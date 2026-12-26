@@ -1,0 +1,4 @@
+interface:
+  display_name: "Meta Ads Growth Planner"
+  short_description: "Plan and scale Meta ads using evidence and unit economics"
+  default_prompt: "Use $meta-ads-growth to diagnose my business and design a 30-day Meta ads plan with retargeting and a 90-day scaling strategy."
